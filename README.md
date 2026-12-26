@@ -35,3 +35,5 @@ Put the three rainfall CSV files in `data/`. It also needs:
 ```
 pip install jupyter tensorflow
 ```
+## Live app
+https://rainfallts-gpqvnmztoanukpu3xz482r.streamlit.app/
